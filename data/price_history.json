@@ -1,4 +1,114 @@
 {
+  "66d651069267": {
+    "price_ty": 5.4,
+    "title": "NHÀ ĐẸP 1/ NGUYỄN VĂN QUÁ, 84M2 BTCT, HẺM 4M THÔNG, 5 TỶ NHỎ TL",
+    "updated_at": "11:55 08/12/2026"
+  },
+  "58b459b2439b": {
+    "price_ty": 6.4,
+    "title": "MẶT TIỀN ĐƯỜNG NHÁNH NGUYỄN VĂN QUÁ, 3PN, HẺM 5M THÔNG, 6 TỶ NHỎ TL",
+    "updated_at": "11:51 08/12/2026"
+  },
+  "b7b8d185771d": {
+    "price_ty": 5.1,
+    "title": "NHÀ ĐẸP BTCT, 1/ NGUYỄN VĂN QUÁ, HẺM 5M KHU CAO TẦNG, 5 TỶ NHỎ TL",
+    "updated_at": "11:48 08/12/2026"
+  },
+  "1536fbbfd722": {
+    "price_ty": 5.7,
+    "title": "NHÀ ĐẸP 1/ NGUYỄN VĂN QUÁ, HẺM 4M, 56M2 BTCT, 5 TỶ HƠN TL",
+    "updated_at": "11:45 08/12/2026"
+  },
+  "e39d31eec919": {
+    "price_ty": 5.4,
+    "title": "NHÀ ĐẸP 1/ NGUYỄN VĂN QUÁ, 63M2 4PN, 5 TỶ NHỎ TL",
+    "updated_at": "11:42 08/12/2026"
+  },
+  "f0c8f885fdf2": {
+    "price_ty": 5.99,
+    "title": "MTKD GẦN SONG HÀNH, DÒNG TIỀN 12TR, 5 TỶ HƠN TL",
+    "updated_at": "11:39 08/12/2026"
+  },
+  "604b656b4e31": {
+    "price_ty": 6.3,
+    "title": "NHÀ ĐẸP 5 TẦNG 6PN, HẺM 5M SÁT NGUYỄN VĂN QUÁ, GIẢM HƠN 1 TỶ, CÒN 6 TỶ NHỎ TL",
+    "updated_at": "11:34 08/12/2026"
+  },
+  "c178e03d62a3": {
+    "price_ty": 5.2,
+    "title": "NHÀ ĐẸP SÂN VƯỜN, HẺM THÔNG GẦN TRƯỜNG CHINH, 4PN 70M2, 5 TỶ HƠN TL",
+    "updated_at": "11:28 08/12/2026"
+  },
+  "40a2c0d44ad9": {
+    "price_ty": 5.3,
+    "title": "MẶT TIỀN HẺM 5M SÁT SONG HÀNH, 64M2 NGANG 5M, GIẢM MẠNH CÒN 5 TỶ HƠN TL",
+    "updated_at": "11:25 08/12/2026"
+  },
+  "d71295fbeb80": {
+    "price_ty": 5.99,
+    "title": "NHÀ ĐẸP SÂN VƯỜN SÁT BÊN KDC AN SƯƠNG, HẺM THÔNG GẦN TRƯỜNG CHINH, 5 TỶ HƠN TL",
+    "updated_at": "11:16 08/12/2026"
+  },
+  "7579e2cb1121": {
+    "price_ty": 5.9,
+    "title": "NHÀ ĐẸP Ở NGAY, HẺM XE HƠI KHU CAO TẦNG, SÁT BÊN TRƯỜNG CHINH, 5 TỶ HƠN TL",
+    "updated_at": "11:07 08/12/2026"
+  },
+  "d9c64adb9e63": {
+    "price_ty": 5.6,
+    "title": "NHÀ KHỦNG 107M2 5.4x20, GẦN NGUYỄN VĂN QUÁ, TRƯỜNG CHINH, 5 TỶ HƠN TL",
+    "updated_at": "10:57 08/12/2026"
+  },
+  "134d1a3e6132": {
+    "price_ty": 5.7,
+    "title": "NHÀ ĐẸP 5 TẦNG, 88M2 4PN, KHU CAO TẦNG PHÂN LÔ HẺM 6M, GIẢM MẠNH GẤP CÒN 5 TỶ HƠN TL",
+    "updated_at": "10:54 08/12/2026"
+  },
+  "2224e13aed69": {
+    "price_ty": 5.2,
+    "title": "NHÀ ĐẸP SÁT TRƯỜNG CHINH, HẺM 5M THÔNG, 63M2, 3PN CHỈ 5 TỶ NHỎ TL",
+    "updated_at": "10:50 08/12/2026"
+  },
+  "dafc071a1422": {
+    "price_ty": 4.95,
+    "title": "NHÀ ĐẸP 3 TẦNG NGUYỄN VĂN QUÁ, 4PN, GẤP BÁN CÒN 4 TỶ HƠN TL",
+    "updated_at": "10:47 08/12/2026"
+  },
+  "4f562755ff3f": {
+    "price_ty": 3.98,
+    "title": "MẶT TIỀN HẺM 5M GẦN COOPMART NGUYỄN ẢNH THỦ, GIẢM MẠNH CÒN 3 TỶ HƠN TL",
+    "updated_at": "10:43 08/12/2026"
+  },
+  "70ebbe36ed9b": {
+    "price_ty": 5.8,
+    "title": "NHÀ ĐẸP 5 TẦNG BỀ THẾ, KHU PHÂN LÔ GẦN HIỆP THÀNH CITY, 5 TỶ HƠN TL",
+    "updated_at": "10:38 08/12/2026"
+  },
+  "f738be43f96d": {
+    "price_ty": 5.9,
+    "title": "NHÀ ĐẸP KHU PHÂN LÔ TRẦN THỊ NĂM, 4x16 5 TẦNG, 5PN, XE HƠI ĐẬU HẺM, 5 TỶ HƠN TL",
+    "updated_at": "10:36 08/12/2026"
+  },
+  "dc75df25e65e": {
+    "price_ty": 5.7,
+    "title": "NHÀ ĐẸP 64M2 3 TẦNG, HẺM 6M THÔNG KHU CAO TẦNG GẦN HIỆP THÀNH CITY, 5 TỶ HƠN TL",
+    "updated_at": "10:32 08/12/2026"
+  },
+  "5c9efc60f0b9": {
+    "price_ty": 5.8,
+    "title": "NHÀ ĐẸP BTCT 64m2, 3 TẦNG 4PN, HẺM 5M KHU CAO TẦNG, GẦN HIỆP THÀNH CITY, 5 TỶ HƠN TL",
+    "updated_at": "10:32 08/12/2026"
+  },
+  "028ecbb73ec1": {
+    "price_ty": 5.65,
+    "title": "NHÀ ĐẸP 5x12, 4 TẦNG 4PN, HẺM 5M KHU CAO TẦNG TRƯƠNG THỊ HOA, ĐỐI DIỆN UBND TTH",
+    "updated_at": "10:06 08/12/2026"
+  },
+  "d6b1710a7110": {
+    "price_ty": 6.5,
+    "title": "NHÀ ĐẸP BỀ THẾ 62M2, NGANG 5.3M, HẺM 7M KHU CAO TẦNG PHÂN LÔ TRẦN THỊ NĂM",
+    "updated_at": "10:03 08/12/2026"
+  },
   "ed69a8732086": {
     "price_ty": 5.1,
     "title": "NHÀ ĐẸP BỀ THẾ NGAY DƯƠNG THỊ MƯỜI, BTCT, HẺM 8M KHU CAO TẦNG, 5 TỶ NHỎ TL",
