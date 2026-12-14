@@ -1,4 +1,14 @@
 {
+  "41dae8b16c8e": {
+    "price_ty": 3.99,
+    "title": "NHÀ 55M2, 2 TẦNG MỚI ĐẸP, 3.x TỶ TL, NGAY ĐH LAO ĐỘNG XÃ HỘI",
+    "updated_at": "21:44 14/12/2026"
+  },
+  "d8dfebe54cf6": {
+    "price_ty": 3.5,
+    "title": "NHÀ 45m2, 2 TẦNG MỚI ĐẸP, NGAY TÂN THỚI HIỆP 21, 3.x TỶ TL",
+    "updated_at": "21:40 14/12/2026"
+  },
   "66d651069267": {
     "price_ty": 5.4,
     "title": "NHÀ ĐẸP 1/ NGUYỄN VĂN QUÁ, 84M2 BTCT, HẺM 4M THÔNG, 5 TỶ NHỎ TL",
@@ -84,6 +94,11 @@
     "title": "NHÀ ĐẸP 5 TẦNG BỀ THẾ, KHU PHÂN LÔ GẦN HIỆP THÀNH CITY, 5 TỶ HƠN TL",
     "updated_at": "10:38 08/12/2026"
   },
+  "f738be43f96d": {
+    "price_ty": 5.9,
+    "title": "NHÀ ĐẸP KHU PHÂN LÔ TRẦN THỊ NĂM, 4x16 5 TẦNG, 5PN, XE HƠI ĐẬU HẺM, 5 TỶ HƠN TL",
+    "updated_at": "10:36 08/12/2026"
+  },
   "dc75df25e65e": {
     "price_ty": 5.7,
     "title": "NHÀ ĐẸP 64M2 3 TẦNG, HẺM 6M THÔNG KHU CAO TẦNG GẦN HIỆP THÀNH CITY, 5 TỶ HƠN TL",
@@ -144,6 +159,11 @@
     "title": "ĐẤT TRỐNG TIỆN XÂY MỚI, HƠN 100M2, 4 TỶ HƠN TL",
     "updated_at": "11:02 28/11/2026"
   },
+  "8650d62b740b": {
+    "price_ty": 3.99,
+    "title": "NHÀ FULL NỘI THẤT 2PN RỘNG Ở NGAY, GẦN NGUYỄN ẢNH THỦ, 3 TỶ HƠN TL",
+    "updated_at": "10:57 28/11/2026"
+  },
   "60face419b69": {
     "price_ty": 5.15,
     "title": "NHÀ ĐẸP GẦN TRẦN THỊ CỜ, HẺM XE HƠI THÔNG, 3PN ĐẸP BTCT, 5 TỶ NHỎ TL",
@@ -173,6 +193,11 @@
     "price_ty": 3.6,
     "title": "NHÀ ĐẸP TRƯƠNG THỊ HOA, 3PN 52M2 Ở NGAY, 3 TỶ NHỎ TL",
     "updated_at": "10:36 28/11/2026"
+  },
+  "ffe969eee9b7": {
+    "price_ty": 5.25,
+    "title": "NHÀ ĐẸP KHU NHÀ GIÀU, 4 TẦNG 4PN Ở NGAY, 5 TỶ NHỎ TL",
+    "updated_at": "10:35 28/11/2026"
   },
   "034a735487f2": {
     "price_ty": 4.25,
@@ -313,6 +338,11 @@
     "price_ty": 5.2,
     "title": "NHÀ ĐẸP BTCT NGAY EMART PHAN HUY ÍCH, 3PN, HẺM XE HƠI ĐẾN NHÀ, 5 TỶ NHỎ TL",
     "updated_at": "09:30 27/11/2026"
+  },
+  "ebfeda516082": {
+    "price_ty": 5.1,
+    "title": "NHÀ BTCT PHẠM VĂN CHIÊU, GẤP BÁN CÒN 5 TỶ NHỎ TL",
+    "updated_at": "09:27 27/11/2026"
   },
   "1bdba3176dbb": {
     "price_ty": 5.4,
@@ -535,7 +565,7 @@
     "updated_at": "20:46 26/11/2026"
   },
   "bcb0da5e35f3": {
-    "price_ty": 3.9,
+    "price_ty": 3.8,
     "title": "NHÀ TO GẦN NGUYỄN THỊ KIỂU, BTCT Ở NGAY, 3 TỶ HƠN TL",
     "updated_at": "20:43 26/11/2026"
   },
@@ -699,6 +729,16 @@
     "title": "NHÀ ĐẸP 5 TẦNG, XE HƠI NGỦ NHÀ, TẶNG NỘI THẤT CAO CẤP, HẺM 6M THÔNG TRẦN THỊ NĂM, 8 TỶ NHỎ TL",
     "updated_at": "10:27 26/11/2026"
   },
+  "3cc9f9b6a738": {
+    "price_ty": 4.0,
+    "title": "MTKD HÀ ĐẶC, 2PN BTCT, 4 TỶ TL",
+    "updated_at": "10:21 26/11/2026"
+  },
+  "37353e849817": {
+    "price_ty": 4.75,
+    "title": "NHÀ ĐẸP FULL NỘI THẤT GIÁP GÒ VẤP, 3PN, 4 TỶ HƠN TL",
+    "updated_at": "10:19 26/11/2026"
+  },
   "ef15c1973464": {
     "price_ty": 3.8,
     "title": "NHÀ ĐẸP BTCT NGUYỄN ẢNH THỦ, KHU CAO TẦNG HẺM XE HƠI 6M ĐẾN NHÀ, 3 TỶ HƠN TL",
@@ -719,6 +759,16 @@
     "title": "NHÀ ĐẸP BTCT 4PN GẦN NGUYỄN ẢNH THỦ, Ở NGAY, 5 TỶ NHỎ TL",
     "updated_at": "09:56 26/11/2026"
   },
+  "7fec8d49df70": {
+    "price_ty": 5.0,
+    "title": "NHÀ RỘNG NGANG 5M GẦN NGUYỄN ẢNH THỦ, BTCT Ở NGAY, 5 TỶ TL",
+    "updated_at": "09:53 26/11/2026"
+  },
+  "b46953c3e88e": {
+    "price_ty": 3.65,
+    "title": "NHÀ CẤP 4 RỘNG 130M2, HẺM XE HƠI 8M THÔNG, 3 TỶ HƠN TL",
+    "updated_at": "09:49 26/11/2026"
+  },
   "ed3b73840d11": {
     "price_ty": 4.45,
     "title": "NHÀ FULL NỘI THẤT, LÊ VĂN KHƯƠNG, Ở NGAY, 4 TỶ NHỎ TL",
@@ -728,6 +778,11 @@
     "price_ty": 5.49,
     "title": "NHÀ ĐẸP PHAN HUY ÍCH FULL NỘI THẤT, 3PN, 5 TỶ NHỎ TL",
     "updated_at": "09:44 26/11/2026"
+  },
+  "7644d1bf358d": {
+    "price_ty": 5.39,
+    "title": "NHÀ ĐẸP FULL NỘI THẤT KHU PHÂN LÔ, PHẠM VĂN CHIÊU, 5 TỶ NHỎ TL",
+    "updated_at": "09:42 26/11/2026"
   },
   "2f5b599305f5": {
     "price_ty": 3.5,
@@ -739,6 +794,26 @@
     "title": "NHÀ ĐẸP BỀ THẾ KHU PHÂN LÔ, GẦN NGUYỄN ẢNH THỦ, 6 TỶ HƠN TL",
     "updated_at": "09:34 26/11/2026"
   },
+  "1be183180ac7": {
+    "price_ty": 6.5,
+    "title": "MTKD HẺM 12M THÔNG, HUỲNH THỊ HAI, 80M2, 6 TỶ HƠN TL",
+    "updated_at": "09:27 26/11/2026"
+  },
+  "f65bd98b00f6": {
+    "price_ty": 6.0,
+    "title": "NHÀ RỘNG HÀ ĐẶC 80M2, KHU CAO TẦNG, HẺM XE HƠI, 6 TỶ TL",
+    "updated_at": "09:23 26/11/2026"
+  },
+  "ea7779c35902": {
+    "price_ty": 4.15,
+    "title": "NHÀ ĐẸP GẦN LÊ VĂN KHƯƠNG, 3PN Ở NGAY, 4 TỶ NHỎ TL",
+    "updated_at": "09:21 26/11/2026"
+  },
+  "c6c609094a33": {
+    "price_ty": 5.05,
+    "title": "NHÀ ĐẸP BÙI VĂN NGỮ KHU CAO TẦNG, HẺM 6M ĐỖ XE THOẢI MÁI, 5 TỶ NHỎ TL",
+    "updated_at": "09:13 26/11/2026"
+  },
   "2c78c6e995d8": {
     "price_ty": 3.4,
     "title": "NHÀ BTCT SONG HÀNH - NGUYỄN VĂN QUÁ GIÁP TÂN BÌNH, GẤP BÁN CÒN 3 TỶ HƠN TL",
@@ -748,6 +823,16 @@
     "price_ty": 5.35,
     "title": "NHÀ ĐẸP FULL NỘI THẤT, GIÁP GÒ VẤP, 3PN Ở NGAY, 5 TỶ HƠN TL",
     "updated_at": "09:06 26/11/2026"
+  },
+  "04731d53fe7f": {
+    "price_ty": 3.9,
+    "title": "NHÀ ĐẸP FULL NỘI THẤT HUỲNH THỊ HAI, KHU CAO TẦNG HẺM 5M, 3 TỶ HƠN TL",
+    "updated_at": "09:03 26/11/2026"
+  },
+  "5fde0af1b5d9": {
+    "price_ty": 4.49,
+    "title": "NHÀ ĐẸP HUỲNH THỊ HAI, BTCT Ở NGAY, 4 TỶ HƠN TL",
+    "updated_at": "09:02 26/11/2026"
   },
   "de9c9df2707f": {
     "price_ty": 4.65,
@@ -779,6 +864,16 @@
     "title": "NHÀ ĐẸP FULL NỘI THẤT LÂM THỊ HỐ, 4PN, HẺM XE HƠI, 6 TỶ TL",
     "updated_at": "08:43 26/11/2026"
   },
+  "87eebb6e1c28": {
+    "price_ty": 5.99,
+    "title": "NHÀ BTCT LÊ ĐỨC THỌ, HẺM 6M 1 TRỤC ĐẾN NHÀ, 4PN, 5 TỶ HƠN TL",
+    "updated_at": "08:40 26/11/2026"
+  },
+  "fb7517da5422": {
+    "price_ty": 2.6,
+    "title": "NHÀ NHỎ GẦN TÔ NGỌC VÂN SANG GÒ VẤP, 2PN 62m2, 2 TỶ HƠN TL",
+    "updated_at": "08:35 26/11/2026"
+  },
   "3b7828bf5f9d": {
     "price_ty": 4.0,
     "title": "NHÀ ĐẸP LÂM THỊ HỐ, HẺM 5M, NHÀ ĐẸP Ở NGAY, GẤP BÁN CÒN 4 TỶ NHỎ TL",
@@ -808,6 +903,11 @@
     "price_ty": 5.7,
     "title": "NHÀ RỘNG 92m2 NGUYỄN VĂN QUÁ, 5 TỶ HƠN TL",
     "updated_at": "08:07 26/11/2026"
+  },
+  "364eb4936f37": {
+    "price_ty": 5.99,
+    "title": "NHÀ ĐẸP PHAN HUY ÍCH, NGANG 4.5M, HẺM XE HƠI ĐẾN NHÀ, 5 TỶ HƠN TL",
+    "updated_at": "08:06 26/11/2026"
   },
   "ed505782df0d": {
     "price_ty": 9.5,
@@ -1059,6 +1159,11 @@
     "title": "NHÀ ĐẸP MẶT TIỀN HẺM LÂM THỊ HỐ, 80M2 3PN, HẺM 6M XE HƠI THÔNG, 6 TỶ HƠN TL",
     "updated_at": "17:40 24/11/2026"
   },
+  "a76806cb0827": {
+    "price_ty": 3.75,
+    "title": "NHÀ ĐẸP HẺM XE HƠI NGUYỄN THỊ KIỂU, KHU CAO TẦNG SẠCH SẼ, 3 TỶ HƠN TL",
+    "updated_at": "17:36 24/11/2026"
+  },
   "805c1954dcb2": {
     "price_ty": 4.1,
     "title": "NHÀ RỘNG 63M2 GẦN NGUYỄN VĂN QUÁ, KHU DÂN CƯ HIỆN HỮU, 4 TỶ NHỎ TL",
@@ -1163,6 +1268,11 @@
     "price_ty": 5.95,
     "title": "NHÀ ĐẸP LÂM THỊ HỐ KHU ĐỒNG BỘ, HẺM 5M THÔNG, 3 TẦNG 3PN, 5 TỶ HƠN TL",
     "updated_at": "16:28 24/11/2026"
+  },
+  "55fa899e5ceb": {
+    "price_ty": 4.15,
+    "title": "NHÀ BTCT NGUYỄN VĂN QUÁ, HẺM 4M KHU DÂN CƯ HIỆN HỮU, 4 TỶ HƠN TL",
+    "updated_at": "16:26 24/11/2026"
   },
   "b5a84ad154fd": {
     "price_ty": 8.8,
@@ -1344,6 +1454,11 @@
     "title": "KHO RỘNG 69m2, HẺM XE HƠI THÔNG TIỆN DI CHUYỂN, GẦN NGUYỄN THỊ BÚP, 5 TỶ HƠN TL",
     "updated_at": "11:15 24/11/2026"
   },
+  "b27cc3b0bffa": {
+    "price_ty": 6.3,
+    "title": "NHÀ ĐẸP MẶT TIỀN HẺM 6M SÁT SONG HÀNH, 4PN, HẺM XE HƠI THÔNG, 6 TỶ HƠN TL",
+    "updated_at": "11:07 24/11/2026"
+  },
   "4e8fb5f8ec22": {
     "price_ty": 5.6,
     "title": "NHÀ ĐẸP 6PN LÀM CHDV, HẺM XE HƠI THÔNG DƯƠNG THỊ MƯỜI, BỆNH VIỆN Q12, GẤP BÁN 5 TỶ HƠN TL",
@@ -1354,10 +1469,50 @@
     "title": "NHÀ ĐẸP 4PN GẦN QUANG TRUNG, 5 TỶ HƠN TL, FULL NỘI THẤT HẺM XE HƠI",
     "updated_at": "22:11 23/11/2026"
   },
+  "bde92aa2eb4c": {
+    "price_ty": 5.35,
+    "title": "NHÀ ĐẸP GẦN TÂN THỚI HIỆP 21, FULL NỘI THẤT 4PN, HẺM XE HƠI ĐẾN NHÀ, 5 TỶ HƠN TL",
+    "updated_at": "22:09 23/11/2026"
+  },
+  "51177cf4e4c8": {
+    "price_ty": 4.7,
+    "title": "NHÀ ĐẸP HIỆP THÀNH 17 FULL NỘI THẤT Ở NGAY, HẺM XE HƠI THÔNG, 4 TỶ HƠN TL",
+    "updated_at": "22:07 23/11/2026"
+  },
+  "efd564625663": {
+    "price_ty": 4.69,
+    "title": "NHÀ ĐẸP GẦN TRƯƠNG THỊ HOA, FULL NỘI THẤT Ở NGAY, 4 TỶ HƠN TL",
+    "updated_at": "22:05 23/11/2026"
+  },
+  "fed8b5571260": {
+    "price_ty": 4.55,
+    "title": "NHÀ ĐẸP 3 TẦNG BTCT NGUYỄN VĂN QUÁ, HẺM XE HƠI THÔNG, 4 TỶ HƠN TL",
+    "updated_at": "22:03 23/11/2026"
+  },
   "9a4911f1c6c3": {
     "price_ty": 3.55,
     "title": "NHÀ ĐẸP TRẦN THỊ NĂM 4 TẦNG 4PN, HẺM XE HƠI, GẤP BÁN CÒN 3 TỶ HƠN TL",
     "updated_at": "22:00 23/11/2026"
+  },
+  "dae7835237cb": {
+    "price_ty": 4.32,
+    "title": "NHÀ ĐẸP NGUYỄN THỊ KIỂU GẦN GÒ VẤP, 52m2, HẺM XE HƠI RỘNG RÃI, 4 TỶ HƠN TL",
+    "updated_at": "21:58 23/11/2026"
+  },
+  "29bc9256c5bc": {
+    "price_ty": 3.5,
+    "title": "NHÀ 53M2, 2 TẦNG 3PN, CHỈ 3.5 TỶ TL, HẺM 5M KHU CAO TẦNG",
+    "updated_at": "21:47 14/12/2026"
+  },
+  "6720cf858012": {
+    "price_ty": 4.25,
+    "title": "NHÀ ĐẸP 78m2 HẺM XE HƠI THÔNG HUỲNH THỊ HAI, 4 TỶ NHỎ TL",
+    "updated_at": "21:52 23/11/2026"
+  },
+  "c717598c8a38": {
+    "price_ty": 5.0,
+    "title": "NHÀ ĐẸP BỀ THẾ 7PN, HẺM XE HƠI HUỲNH THỊ HAI, 5 TỶ TL",
+    "updated_at": "21:49 23/11/2026"
   },
   "49a161d9ffd7": {
     "price_ty": 5.4,
@@ -1374,10 +1529,20 @@
     "title": "NHÀ ĐẸP HẺM XE HƠI TRẦN THỊ CỜ, KHU CAO TẦNG ĐỒNG BỘ, 5 TỶ HƠN TL",
     "updated_at": "21:38 23/11/2026"
   },
+  "caffbd9c548a": {
+    "price_ty": 5.19,
+    "title": "NHÀ 106m2 6PN TRẦN THỊ CỜ, HẺM XE HƠI, GẤP BÁN CÒN 5 TỶ HƠN TL",
+    "updated_at": "21:35 23/11/2026"
+  },
   "d65089a86340": {
     "price_ty": 5.35,
     "title": "NHÀ ĐẸP GẦN NGUYỄN THỊ KIỂU, 4PN RỘNG FULL NỘI THẤT, HẺM XE HƠI, 5 TỶ HƠN TL",
     "updated_at": "21:33 23/11/2026"
+  },
+  "de0fbc9ba767": {
+    "price_ty": 5.99,
+    "title": "NHÀ ĐẸP PHẠM VĂN CHIÊU, HẺM XE HƠI KHU CAO TẦNG, 5 TỲ HƠN TL",
+    "updated_at": "21:30 23/11/2026"
   },
   "9d576ceae4ea": {
     "price_ty": 5.9,
@@ -1388,6 +1553,16 @@
     "price_ty": 4.7,
     "title": "NHÀ ĐẸP FULL NỘI THẤT GẦN SONG HÀNH, 4PN Ở NGAY, 4 TỶ HƠN TL",
     "updated_at": "21:24 23/11/2026"
+  },
+  "3c05a32fd273": {
+    "price_ty": 5.2,
+    "title": "NHÀ ĐẸP GẦN DH LAO ĐỘNG XÃ HỘI, HẺM XE HƠI ĐẾN NHÀ, 88m2 3PN BTCT RỘNG RÃI, 5 TỶ NHỎ TL",
+    "updated_at": "21:22 23/11/2026"
+  },
+  "5c5248129b51": {
+    "price_ty": 3.35,
+    "title": "NHÀ ĐẸP BTCT GẦN CVPM QUANG TRUNG, HẺM XE HƠI CHỈ 3 TỶ NHỎ TL",
+    "updated_at": "21:19 23/11/2026"
   },
   "d7bc6d73097d": {
     "price_ty": 4.45,
@@ -1594,6 +1769,11 @@
     "title": "NHÀ ĐẸP TÔ KÝ - NGUYỄN ẢNH THỦ, 3PN NGANG 4.5M, FULL NỘI THẤT, NHỈNH 5 TỶ TL",
     "updated_at": "14:47 23/11/2026"
   },
+  "d9a1aa999ea7": {
+    "price_ty": 4.85,
+    "title": "NHÀ ĐẸP GẦN LÂM THỊ HỐ, FULL NỘI THẤT 4PN Ở NGAY, HẺM XE HƠI ĐẾN NHÀ, CHỈ NHỈNH 5 TỶ TL",
+    "updated_at": "14:43 23/11/2026"
+  },
   "2b1a335a0b2d": {
     "price_ty": 2.98,
     "title": "NHÀ ĐẸP TÂN THỚI HIỆP 21, GẦN DƯƠNG THỊ MƯỜI, NHỈNH 2 TỲ",
@@ -1668,6 +1848,11 @@
     "price_ty": 5.88,
     "title": "NHÀ ĐẸP XE HƠI VÀO NHÀ, KHU CAO TẦNG NGUYỄN THỊ BÚP, NGANG 4.5M, 5 TỶ HƠN TL",
     "updated_at": "21:07 22/11/2026"
+  },
+  "65e9eea61049": {
+    "price_ty": 4.0,
+    "title": "NHÀ ĐẸP Ở NGAY, 70m2 3PN, HẺM 4M NGAY TRẦN THỊ CỜ, THỚI AN, 4 TỶ TL",
+    "updated_at": "21:03 22/11/2026"
   },
   "5d0531cf1766": {
     "price_ty": 3.55,
@@ -1789,174 +1974,9 @@
     "title": "BÁN NHÀ GẦN PHAN HUY ÍCH GÒ VẤP 3PN FULL NỘI THẤT, HXH, NHỈNH 4 TỶ TL",
     "updated_at": "09:11 31/08/2026"
   },
-  "3c05a32fd273": {
-    "price_ty": 5.2,
-    "title": "NHÀ ĐẸP GẦN DH LAO ĐỘNG XÃ HỘI, HẺM XE HƠI ĐẾN NHÀ, 88m2 3PN BTCT RỘNG RÃI, 5 TỶ NHỎ TL",
-    "updated_at": "21:22 23/11/2026"
-  },
-  "5c5248129b51": {
-    "price_ty": 3.35,
-    "title": "NHÀ ĐẸP BTCT GẦN CVPM QUANG TRUNG, HẺM XE HƠI CHỈ 3 TỶ NHỎ TL",
-    "updated_at": "21:19 23/11/2026"
-  },
-  "f738be43f96d": {
-    "price_ty": 5.9,
-    "title": "NHÀ ĐẸP KHU PHÂN LÔ TRẦN THỊ NĂM, 4x16 5 TẦNG, 5PN, XE HƠI ĐẬU HẺM, 5 TỶ HƠN TL",
-    "updated_at": "10:36 08/12/2026"
-  },
-  "8650d62b740b": {
-    "price_ty": 3.99,
-    "title": "NHÀ FULL NỘI THẤT 2PN RỘNG Ở NGAY, GẦN NGUYỄN ẢNH THỦ, 3 TỶ HƠN TL",
-    "updated_at": "10:57 28/11/2026"
-  },
-  "ffe969eee9b7": {
-    "price_ty": 5.25,
-    "title": "NHÀ ĐẸP KHU NHÀ GIÀU, 4 TẦNG 4PN Ở NGAY, 5 TỶ NHỎ TL",
-    "updated_at": "10:35 28/11/2026"
-  },
-  "3cc9f9b6a738": {
-    "price_ty": 4.0,
-    "title": "MTKD HÀ ĐẶC, 2PN BTCT, 4 TỶ TL",
-    "updated_at": "10:21 26/11/2026"
-  },
-  "37353e849817": {
-    "price_ty": 4.75,
-    "title": "NHÀ ĐẸP FULL NỘI THẤT GIÁP GÒ VẤP, 3PN, 4 TỶ HƠN TL",
-    "updated_at": "10:19 26/11/2026"
-  },
-  "7fec8d49df70": {
-    "price_ty": 5.0,
-    "title": "NHÀ RỘNG NGANG 5M GẦN NGUYỄN ẢNH THỦ, BTCT Ở NGAY, 5 TỶ TL",
-    "updated_at": "09:53 26/11/2026"
-  },
-  "b46953c3e88e": {
-    "price_ty": 3.65,
-    "title": "NHÀ CẤP 4 RỘNG 130M2, HẺM XE HƠI 8M THÔNG, 3 TỶ HƠN TL",
-    "updated_at": "09:49 26/11/2026"
-  },
-  "7644d1bf358d": {
-    "price_ty": 5.39,
-    "title": "NHÀ ĐẸP FULL NỘI THẤT KHU PHÂN LÔ, PHẠM VĂN CHIÊU, 5 TỶ NHỎ TL",
-    "updated_at": "09:42 26/11/2026"
-  },
-  "1be183180ac7": {
-    "price_ty": 6.5,
-    "title": "MTKD HẺM 12M THÔNG, HUỲNH THỊ HAI, 80M2, 6 TỶ HƠN TL",
-    "updated_at": "09:27 26/11/2026"
-  },
-  "f65bd98b00f6": {
-    "price_ty": 6.0,
-    "title": "NHÀ RỘNG HÀ ĐẶC 80M2, KHU CAO TẦNG, HẺM XE HƠI, 6 TỶ TL",
-    "updated_at": "09:23 26/11/2026"
-  },
-  "ea7779c35902": {
-    "price_ty": 4.15,
-    "title": "NHÀ ĐẸP GẦN LÊ VĂN KHƯƠNG, 3PN Ở NGAY, 4 TỶ NHỎ TL",
-    "updated_at": "09:21 26/11/2026"
-  },
-  "c6c609094a33": {
-    "price_ty": 5.05,
-    "title": "NHÀ ĐẸP BÙI VĂN NGỮ KHU CAO TẦNG, HẺM 6M ĐỖ XE THOẢI MÁI, 5 TỶ NHỎ TL",
-    "updated_at": "09:13 26/11/2026"
-  },
-  "04731d53fe7f": {
-    "price_ty": 3.9,
-    "title": "NHÀ ĐẸP FULL NỘI THẤT HUỲNH THỊ HAI, KHU CAO TẦNG HẺM 5M, 3 TỶ HƠN TL",
-    "updated_at": "09:03 26/11/2026"
-  },
-  "5fde0af1b5d9": {
-    "price_ty": 4.49,
-    "title": "NHÀ ĐẸP HUỲNH THỊ HAI, BTCT Ở NGAY, 4 TỶ HƠN TL",
-    "updated_at": "09:02 26/11/2026"
-  },
-  "87eebb6e1c28": {
-    "price_ty": 5.99,
-    "title": "NHÀ BTCT LÊ ĐỨC THỌ, HẺM 6M 1 TRỤC ĐẾN NHÀ, 4PN, 5 TỶ HƠN TL",
-    "updated_at": "08:40 26/11/2026"
-  },
-  "fb7517da5422": {
-    "price_ty": 2.6,
-    "title": "NHÀ NHỎ GẦN TÔ NGỌC VÂN SANG GÒ VẤP, 2PN 62m2, 2 TỶ HƠN TL",
-    "updated_at": "08:35 26/11/2026"
-  },
-  "a76806cb0827": {
-    "price_ty": 3.75,
-    "title": "NHÀ ĐẸP HẺM XE HƠI NGUYỄN THỊ KIỂU, KHU CAO TẦNG SẠCH SẼ, 3 TỶ HƠN TL",
-    "updated_at": "17:36 24/11/2026"
-  },
-  "55fa899e5ceb": {
-    "price_ty": 4.15,
-    "title": "NHÀ BTCT NGUYỄN VĂN QUÁ, HẺM 4M KHU DÂN CƯ HIỆN HỮU, 4 TỶ HƠN TL",
-    "updated_at": "16:26 24/11/2026"
-  },
-  "b27cc3b0bffa": {
-    "price_ty": 6.3,
-    "title": "NHÀ ĐẸP MẶT TIỀN HẺM 6M SÁT SONG HÀNH, 4PN, HẺM XE HƠI THÔNG, 6 TỶ HƠN TL",
-    "updated_at": "11:07 24/11/2026"
-  },
-  "bde92aa2eb4c": {
-    "price_ty": 5.35,
-    "title": "NHÀ ĐẸP GẦN TÂN THỚI HIỆP 21, FULL NỘI THẤT 4PN, HẺM XE HƠI ĐẾN NHÀ, 5 TỶ HƠN TL",
-    "updated_at": "22:09 23/11/2026"
-  },
-  "51177cf4e4c8": {
-    "price_ty": 4.7,
-    "title": "NHÀ ĐẸP HIỆP THÀNH 17 FULL NỘI THẤT Ở NGAY, HẺM XE HƠI THÔNG, 4 TỶ HƠN TL",
-    "updated_at": "22:07 23/11/2026"
-  },
-  "efd564625663": {
-    "price_ty": 4.69,
-    "title": "NHÀ ĐẸP GẦN TRƯƠNG THỊ HOA, FULL NỘI THẤT Ở NGAY, 4 TỶ HƠN TL",
-    "updated_at": "22:05 23/11/2026"
-  },
-  "fed8b5571260": {
-    "price_ty": 4.55,
-    "title": "NHÀ ĐẸP 3 TẦNG BTCT NGUYỄN VĂN QUÁ, HẺM XE HƠI THÔNG, 4 TỶ HƠN TL",
-    "updated_at": "22:03 23/11/2026"
-  },
-  "dae7835237cb": {
-    "price_ty": 4.32,
-    "title": "NHÀ ĐẸP NGUYỄN THỊ KIỂU GẦN GÒ VẤP, 52m2, HẺM XE HƠI RỘNG RÃI, 4 TỶ HƠN TL",
-    "updated_at": "21:58 23/11/2026"
-  },
-  "6720cf858012": {
-    "price_ty": 4.25,
-    "title": "NHÀ ĐẸP 78m2 HẺM XE HƠI THÔNG HUỲNH THỊ HAI, 4 TỶ NHỎ TL",
-    "updated_at": "21:52 23/11/2026"
-  },
-  "c717598c8a38": {
-    "price_ty": 5.0,
-    "title": "NHÀ ĐẸP BỀ THẾ 7PN, HẺM XE HƠI HUỲNH THỊ HAI, 5 TỶ TL",
-    "updated_at": "21:49 23/11/2026"
-  },
-  "caffbd9c548a": {
-    "price_ty": 5.19,
-    "title": "NHÀ 106m2 6PN TRẦN THỊ CỜ, HẺM XE HƠI, GẤP BÁN CÒN 5 TỶ HƠN TL",
-    "updated_at": "21:35 23/11/2026"
-  },
-  "de0fbc9ba767": {
-    "price_ty": 5.99,
-    "title": "NHÀ ĐẸP PHẠM VĂN CHIÊU, HẺM XE HƠI KHU CAO TẦNG, 5 TỲ HƠN TL",
-    "updated_at": "21:30 23/11/2026"
-  },
-  "d9a1aa999ea7": {
-    "price_ty": 5.38,
-    "title": "NHÀ ĐẸP GẦN LÂM THỊ HỐ, FULL NỘI THẤT 4PN Ở NGAY, HẺM XE HƠI ĐẾN NHÀ, CHỈ NHỈNH 5 TỶ TL",
-    "updated_at": "14:43 23/11/2026"
-  },
-  "65e9eea61049": {
-    "price_ty": 4.0,
-    "title": "NHÀ ĐẸP Ở NGAY, 70m2 3PN, HẺM 4M NGAY TRẦN THỊ CỜ, THỚI AN, 4 TỶ TL",
-    "updated_at": "21:03 22/11/2026"
-  },
   "26977abe7b67": {
     "price_ty": 4.2,
     "title": "NHÀ HẺM XE HƠI THÔNG NGAY GALAXY NGUYỄN VĂN QUÁ, 52m2, 4 TỶ NHỎ TL",
     "updated_at": "11:26 25/07/2026"
-  },
-  "ebfeda516082": {
-    "price_ty": 5.35,
-    "title": "NHÀ BTCT PHẠM VĂN CHIÊU, GẤP BÁN CÒN 5 TỶ NHỎ TL",
-    "updated_at": "09:27 27/11/2026"
   }
 }
