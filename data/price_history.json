@@ -1,4 +1,39 @@
 {
+  "77b1a681f0be": {
+    "price_ty": 2.65,
+    "title": "NHÀ XINH 34M2 2 TẦNG, SHR, NGAY NGUYỄN ẢNH THỦ SẦM UẤT, 2 TỶ HƠN TL",
+    "updated_at": "21:33 15/12/2026"
+  },
+  "93e3dbfe15be": {
+    "price_ty": 4.3,
+    "title": "NHÀ 80M2 2 TẦNG 3PN, NGANG 6M, CHỈ 4.X TỶ TL, LÊ VĂN KHƯƠNG",
+    "updated_at": "22:01 14/12/2026"
+  },
+  "025256ea3103": {
+    "price_ty": 3.6,
+    "title": "NHÀ 55M2, 2 TẦNG, 3.X TỶ TL, GẦN CHỢ TÂN CHÁNH HIỆP",
+    "updated_at": "21:59 14/12/2026"
+  },
+  "cb9eadda8d73": {
+    "price_ty": 4.0,
+    "title": "NHÀ ĐẸP 5x8, 2 TẦNG NGUYỄN VĂN QUÁ, 4 TỶ TL",
+    "updated_at": "21:56 14/12/2026"
+  },
+  "29cddafe19a7": {
+    "price_ty": 3.0,
+    "title": "NHÀ 40M2, 2 TẦNG FULL NỘI THẤT, CHỈ 3 TỶ TL, GẦN GÒ VẤP",
+    "updated_at": "21:52 14/12/2026"
+  },
+  "22f32714492e": {
+    "price_ty": 3.2,
+    "title": "NHÀ 51M2, 2 TẦNG, CHỈ 3.2 TỶ TL, SAU CVPM QUANG TRUNG",
+    "updated_at": "21:50 14/12/2026"
+  },
+  "29bc9256c5bc": {
+    "price_ty": 3.5,
+    "title": "NHÀ 53M2, 2 TẦNG 3PN, CHỈ 3.5 TỶ TL, HẺM 5M KHU CAO TẦNG",
+    "updated_at": "21:47 14/12/2026"
+  },
   "41dae8b16c8e": {
     "price_ty": 3.99,
     "title": "NHÀ 55M2, 2 TẦNG MỚI ĐẸP, 3.x TỶ TL, NGAY ĐH LAO ĐỘNG XÃ HỘI",
@@ -120,7 +155,7 @@
     "updated_at": "10:03 08/12/2026"
   },
   "ed69a8732086": {
-    "price_ty": 5.1,
+    "price_ty": 5.4,
     "title": "NHÀ ĐẸP BỀ THẾ NGAY DƯƠNG THỊ MƯỜI, BTCT, HẺM 8M KHU CAO TẦNG, 5 TỶ NHỎ TL",
     "updated_at": "11:31 28/11/2026"
   },
@@ -1025,7 +1060,7 @@
     "updated_at": "10:43 25/11/2026"
   },
   "e0789a0f8079": {
-    "price_ty": 4.9,
+    "price_ty": 4.7,
     "title": "NHÀ ĐẸP GẦN NGUYỄN VĂN KHỐI, BTCT Ở NGAY, 4 TỶ HƠN TL",
     "updated_at": "10:13 25/11/2026"
   },
@@ -1360,7 +1395,7 @@
     "updated_at": "15:14 24/11/2026"
   },
   "97a7525bee22": {
-    "price_ty": 8.9,
+    "price_ty": 8.6,
     "title": "NHÀ ĐẸP FULL NỘI THẤT 4PN Ở NGAY, HẺM XE HƠI ĐẾN NHÀ, 8 TỶ HƠN TL",
     "updated_at": "15:12 24/11/2026"
   },
@@ -1498,11 +1533,6 @@
     "price_ty": 4.32,
     "title": "NHÀ ĐẸP NGUYỄN THỊ KIỂU GẦN GÒ VẤP, 52m2, HẺM XE HƠI RỘNG RÃI, 4 TỶ HƠN TL",
     "updated_at": "21:58 23/11/2026"
-  },
-  "29bc9256c5bc": {
-    "price_ty": 3.5,
-    "title": "NHÀ 53M2, 2 TẦNG 3PN, CHỈ 3.5 TỶ TL, HẺM 5M KHU CAO TẦNG",
-    "updated_at": "21:47 14/12/2026"
   },
   "6720cf858012": {
     "price_ty": 4.25,
@@ -1950,7 +1980,7 @@
     "updated_at": "11:47 21/11/2026"
   },
   "a1dc6fc5907d": {
-    "price_ty": 4.7,
+    "price_ty": 4.65,
     "title": "NHÀ ĐẸP QUANG TRUNG TẶNG NỘI THẤT, NGAY EMART PHAN HUY ÍCH, NHỈNH 4 TỶ CÒN TL",
     "updated_at": "11:42 21/11/2026"
   },
