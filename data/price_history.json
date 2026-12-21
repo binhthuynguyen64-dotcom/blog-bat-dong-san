@@ -265,7 +265,7 @@
     "updated_at": "10:30 28/11/2026"
   },
   "8b4d25c97d7a": {
-    "price_ty": 4.45,
+    "price_ty": 4.3,
     "title": "NHÀ ĐẸP 4 TẦNG 4PN TRƯƠNG THỊ HOA, HẺM XE HƠI, GẤP BÁN GIẢM MẠNH 1 TỶ CÒN 4 TỶ HƠN TL",
     "updated_at": "10:26 28/11/2026"
   },
@@ -1689,20 +1689,10 @@
     "title": "NHÀ ĐẸP GẦN PHAN HUY ÍCH, 57m2 NGANG 5.5M, 3PN Ở NGAY, HẺM XE HƠI, 5 TỶ TL",
     "updated_at": "19:52 23/11/2026"
   },
-  "3d6c69c41db0": {
-    "price_ty": 3.8,
-    "title": "NHÀ NHỎ XINH GẦN TÔ KÝ, 2 TẦNG 2PN BTCT, NHỈNH 3 TỶ TL",
-    "updated_at": "19:49 23/11/2026"
-  },
   "73482cc6fbae": {
     "price_ty": 4.35,
     "title": "NHÀ ĐẸP GẦN HIỆP THÀNH 17, HẺM XE HƠI ĐẾN NHÀ, KHU CAO TẦNG, 4 TỶ HƠN TL",
     "updated_at": "19:46 23/11/2026"
-  },
-  "872d03a73f72": {
-    "price_ty": 3.2,
-    "title": "NHÀ ĐẸP NGUYỄN VĂN QUÁ, BTCT Ở NGAY, 3 TỶ NHỎ TL",
-    "updated_at": "19:42 23/11/2026"
   },
   "4cf7c01d649d": {
     "price_ty": 2.8,
@@ -1925,7 +1915,7 @@
     "updated_at": "16:08 22/11/2026"
   },
   "8fa3718098f0": {
-    "price_ty": 4.45,
+    "price_ty": 4.3,
     "title": "NHÀ ĐẸP HẺM XE HƠI TRƯƠNG THỊ HOA, 4PN BTCT Ở NGAY, GIẢM HƠN 1 TỶ CÒN TL, GẦN MEGA HIỆP PHÚ",
     "updated_at": "12:10 21/11/2026"
   },
@@ -1973,6 +1963,16 @@
     "price_ty": 4.2,
     "title": "NHÀ HẺM XE HƠI THÔNG NGAY GALAXY NGUYỄN VĂN QUÁ, 52m2, 4 TỶ NHỎ TL",
     "updated_at": "11:26 25/07/2026"
+  },
+  "3d6c69c41db0": {
+    "price_ty": 3.8,
+    "title": "NHÀ NHỎ XINH GẦN TÔ KÝ, 2 TẦNG 2PN BTCT, NHỈNH 3 TỶ TL",
+    "updated_at": "19:49 23/11/2026"
+  },
+  "872d03a73f72": {
+    "price_ty": 3.2,
+    "title": "NHÀ ĐẸP NGUYỄN VĂN QUÁ, BTCT Ở NGAY, 3 TỶ NHỎ TL",
+    "updated_at": "19:42 23/11/2026"
   },
   "1c24683d5d9a": {
     "price_ty": 5.09,
